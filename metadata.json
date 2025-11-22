@@ -1,0 +1,5 @@
+{
+  "name": "ThermoGlobe",
+  "description": "An interactive global temperature explorer powered by Gemini. Click on countries to see their current extreme temperatures, or view the hottest and coldest places on Earth in real-time.",
+  "requestFramePermissions": []
+}
